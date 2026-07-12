@@ -1,119 +1,84 @@
-# Terms and Conditions - Service Agreement
+# ShipWiz Terms and Conditions
 
-## Document Overview
-- **Effective Date**: June 2, 2025
-- **Company**: ShipWiz LLC, 1209 Mountain Rd Pl NE, STE R, Albuquerque, NM 87110
-- **Service**: ShipWiz iOS application
-- **Jurisdiction**: Arizona, United States
-- **Age Requirement**: Users must be over 18 years old
+## Document information
 
-## Key Definitions
-- **Application**: ShipWiz software program for iOS devices
-- **Service**: The ShipWiz shipping label platform
-- **Goods**: Shipping labels and related services offered for sale
-- **Orders**: User requests to purchase shipping labels
-- **Account**: Unique user account for service access
+- **Effective date:** June 2, 2025
+- **Last updated:** June 2, 2025
+- **Terms version:** `2025-06-02`
+- **Company:** ShipWiz LLC, 1209 Mountain Rd Pl NE, STE R, Albuquerque, NM 87110
+- **Service:** ShipWiz application and related shipping-label services
+- **Age requirement:** Users must be over 18
 
-## Service Agreement Terms
+## Agreement and eligibility
 
-### User Acknowledgment
-- **Binding Agreement**: Terms govern service use and user-company relationship
-- **Access Conditions**: Service access conditioned on term acceptance
-- **Age Verification**: Users must be 18+ to use the service
-- **Privacy Policy**: Must also accept privacy policy for service use
+- The Terms govern use of ShipWiz and form a binding agreement with ShipWiz LLC.
+- Users must be at least 18 and legally able to enter a contract.
+- Continued access requires acceptance of and compliance with the Terms.
+- Use of ShipWiz is also subject to the separate Privacy Policy.
 
-### Account Management
-- **Information Accuracy**: Users must provide accurate, complete, current information
-- **Password Security**: Users responsible for password protection and account activities
-- **Unauthorized Use**: Immediate notification required for security breaches
-- **Username Policy**: Restrictions on inappropriate or infringing usernames
+## Accounts
 
-## Order Processing & Payments
+- Account information must remain accurate, complete, and current.
+- Users are responsible for protecting their credentials and for Account activity.
+- Unauthorized use or security breaches must be reported promptly.
+- Usernames may not impersonate others, infringe rights, or contain offensive material.
+- Guest or anonymous access may not preserve purchased-label history indefinitely; registration is recommended for continued access.
 
-### Order Requirements
-- **Legal Capacity**: Users must be legally capable of entering binding contracts
-- **Information Provision**: Required details include name, email, phone, address, payment info
-- **Payment Authorization**: Legal right to use payment methods required
-- **Information Accuracy**: Warranty of true, correct, complete information
+## Orders, pricing, and payments
 
-### Order Management
-- **Cancellation Rights**: Company reserves right to refuse/cancel orders
-- **Cancellation Reasons**: Availability issues, pricing errors, suspected fraud
-- **User Cancellation**: Subject to returns policy terms
-- **Refund Timeline**: 7-day maximum for refund processing
+- Users must have authority to use the payment method associated with an Order.
+- Order and payment information must be true, correct, and complete.
+- Information may be provided to payment processors to complete an Order.
+- ShipWiz may refuse or cancel Orders for availability, pricing, Order, fraud, or legality concerns.
+- Prices may change before Order acceptance and, in limited circumstances outside ShipWiz's control, after acceptance.
+- Payment methods may include approved credit or debit cards and Apple Pay.
+- Any return or cancellation right is subject to the full Terms and any applicable Returns Policy.
 
-### Pricing & Payments
-- **Payment Methods**: Visa, MasterCard, American Express, PayPal, other approved methods
-- **Price Revisions**: Company may revise prices prior to order acceptance
-- **External Factors**: Price adjustments for government actions, duties, shipping changes
-- **Authorization Requirements**: Payment card validation and authorization needed
+## Carrier surcharges
 
-## Surcharge Policy
-- **Carrier Surcharges**: Additional fees for inaccurate shipment details
-- **User Responsibility**: Senders liable for incorrect package specifications
-- **Timeline**: Surcharges may occur within one month of shipment
-- **Account Actions**: Failure to pay may result in account suspension
-- **Processing Fees**: 10% fee for excessive surcharges
-- **Collections**: Overdue invoices subject to Rocket Receivables collections
+- Senders are responsible for carrier adjustments caused by inaccurate package weight, dimensions, specifications, or address information.
+- ShipWiz may contact the sender about an adjustment and may restrict an Account while an invoice remains unpaid.
+- ShipWiz may require all open invoices to be settled before restoring access.
+- Communicated surcharges may be charged to an on-file payment method.
+- Excessive or costly surcharges may include a 10% processing fee.
+- Overdue invoices or disputed surcharge invoices may be referred to Rocket Receivables.
 
-## Package Holding and Disposal Policy
-- **Disputed Charge Packages**: For packages with disputed charges that reach our warehouse due to incorrect address, carrier rejection, recipient refusal, or any other reason
-- **Package Retention**: ShipWiz reserves the right to hold packages until payment is received for disputed charges
-- **Payment Timeline**: If payment is not received within 3 months of package arrival at warehouse
-- **Package Disposal**: ShipWiz has the right to discard packages after 3-month holding period
-- **Liability Limitation**: ShipWiz is not responsible for packages or contents after disposal
+## Package holding and disposal
 
-## Intellectual Property
-- **Company Ownership**: Service content, features, functionality remain company property
-- **Protection Coverage**: Copyright, trademark, and other applicable laws
-- **Usage Restrictions**: Company trademarks require prior written consent
-- **Original Content**: Excludes user-provided or third-party content
+- ShipWiz may hold packages that reach its warehouse with disputed charges.
+- Unresolved packages may be discarded three months after arrival.
+- ShipWiz is not responsible for a package or its contents after disposal.
 
-## User Feedback & Content
-- **Rights Assignment**: All feedback rights assigned to company
-- **Licensing Terms**: Perpetual, irrevocable, royalty-free worldwide license
-- **Usage Rights**: Reproduce, disclose, distribute, modify without restriction
-- **Content Scope**: Innovations, suggestions, performance feedback included
+## Promotions, intellectual property, and feedback
 
-## Service Limitations
+- Separate Promotion rules control if they conflict with the Terms.
+- ShipWiz retains ownership of the Service, its original content, features, and functionality.
+- ShipWiz trademarks and trade dress require prior written consent for use.
+- Feedback is assigned or broadly licensed to ShipWiz as described in the full Terms.
 
-### Liability Limitations
-- **Damage Cap**: Liability limited to amount paid or $100 USD maximum
-- **Excluded Damages**: No liability for special, incidental, indirect, consequential damages
-- **Service Interruption**: No guarantee of uninterrupted or error-free service
-- **Third-Party Content**: No control over linked websites or services
+## Third parties, termination, and service limitations
 
-### Service Disclaimers
-- **"AS IS" Provision**: Service provided without warranties of any kind
-- **Availability**: No guarantee of continuous service availability
-- **Compatibility**: No assurance of compatibility with other systems
-- **Error Correction**: No guarantee that errors can or will be corrected
+- ShipWiz does not control or assume responsibility for third-party websites or services.
+- Accounts may be suspended or terminated for a Terms violation.
+- Liability is limited to the amount paid through the Service or USD $100 when nothing was purchased, to the extent permitted by law.
+- The Service is provided "as is" and "as available" without warranties to the extent permitted by law.
 
-## Legal Framework
+## Law and disputes
 
-### Governing Law
-- **Jurisdiction**: Arizona state law governs terms and service use
-- **Conflict Resolution**: Disputes subject to Arizona legal framework
-- **International Users**: May be subject to additional local, state, national laws
+- Arizona law governs, excluding conflict-of-law rules.
+- Users agree to first attempt informal dispute resolution by contacting ShipWiz.
+- Mandatory local consumer protections continue to apply where required, including for European Union consumers.
+- Users must comply with United States embargo and restricted-party requirements.
 
-### Dispute Resolution
-- **Informal Resolution**: First attempt through direct company contact
-- **Escalation Process**: Formal procedures if informal resolution fails
-- **Legal Compliance**: EU and US legal compliance provisions
+## General provisions
 
-### Termination
-- **Company Rights**: Immediate termination without notice for term breaches
-- **User Rights**: May discontinue service use at any time
-- **Effect**: Service access ceases immediately upon termination
+- Invalid or unenforceable provisions are interpreted to preserve their purpose while the remainder stays effective.
+- Failure to exercise a right is not a future waiver of that right.
+- The English version controls if translated Terms conflict.
+- ShipWiz will make reasonable efforts to provide at least 30 days' notice before a material revision takes effect.
 
-## Contact Information
-- **Email Support**: support@shipwiz.app
-- **Website Contact**: shipwiz.app/#ContactUs
-- **Postal Address**: 1209 Mountain Rd Pl NE, STE R, Albuquerque, NM 87110
-- **Support Scope**: Questions, terms clarification, dispute resolution
+## Contact
 
-## Terms Updates
-- **Modification Rights**: Company may modify terms at sole discretion
-- **Notice Period**: 30-day notice for material changes
-- **Continued Use**: Acceptance of new terms through service use
-- **Disagreement**: Users should discontinue service if terms unacceptable
+- **Email:** `support@shipwiz.app`
+- **Website:** `https://www.shipwiz.app/#contact-us`
+- **Mail:** 1209 Mountain Rd Pl NE, STE R, Albuquerque, NM 87110, United States

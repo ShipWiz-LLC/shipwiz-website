@@ -1,116 +1,57 @@
-# Privacy Policy - Comprehensive Data Protection Documentation
+# ShipWiz Privacy Policy
 
-## Document Overview
-- **Effective Date**: June 2, 2025
-- **Company**: ShipWiz LLC, 1209 Mountain Rd Pl NE, STE R, Albuquerque, NM 87110
-- **Scope**: Application and service data handling practices
-- **Compliance**: GDPR, CCPA, and US federal privacy regulations
+## Document information
 
-## Key Definitions
-- **Service**: ShipWiz iOS application
-- **Personal Data**: Any information relating to identified or identifiable individuals
-- **Processing**: Collection, use, storage, and disclosure of personal information
-- **Data Controller**: ShipWiz LLC for GDPR purposes
-- **Business/Consumer**: Definitions per CCPA California regulations
+- **Effective date:** July 12, 2026
+- **Last updated:** July 12, 2026
+- **Policy version:** `2026-07-12`
+- **Company:** ShipWiz LLC, 1209 Mountain Rd Pl NE, STE R, Albuquerque, NM 87110
+- **Scope:** ShipWiz iOS app, website, customer support, and related shipping services
 
-## Data Collection Practices
+## What ShipWiz collects
 
-### Personal Information Types
-- **Contact Information**: Email address, full name, phone number
-- **Address Data**: Physical address, state, province, ZIP/postal code, city
-- **Usage Data**: Automatically collected service interaction information
-- **Device Information**: IP address, browser type, mobile device identifiers
-- **Commercial Data**: Purchase history, service usage patterns
+- Account and contact information: name, email, telephone number, sign-in information, and support contact details.
+- Sender, return, and recipient shipping addresses.
+- Shipment content: package measurements, customs data, supported hazardous-material declarations, insurance descriptions and values, signature options, and package presets.
+- Payment and commercial information processed through Stripe or Apple Pay, including transaction status, label purchases, insurance, refunds, and surcharges. ShipWiz does not store full card numbers or card security codes.
+- Firebase account IDs, app/device installation IDs, push subscriptions, shipment IDs, label IDs, and tracking numbers.
+- App and website interactions, notification engagement, sessions, printing, sharing, and checkout events.
+- General country or region inferred from IP address. The app does not request precise GPS location.
+- Crash, diagnostic, device, operating-system, app-version, language, time-zone, carrier, and network information.
+- Support messages, survey responses, and policy acknowledgment records.
 
-### Data Sources
-- **Direct Collection**: User-provided information during registration and usage
-- **Automatic Collection**: Device and usage data through service interaction
-- **Service Providers**: Third-party vendor data sharing with consent
-- **Indirect Collection**: Behavioral data from service navigation
+## Feature-specific disclosures
 
-## Data Usage Purposes
+- **Contact import:** the app uses Apple's picker for one user-selected contact and does not upload the full address book.
+- **Camera:** Stripe's payment interface may use the camera to scan card details; ShipWiz does not retain a card photograph.
+- **Face ID:** authentication occurs through iOS; ShipWiz does not receive or store biometric templates.
+- **Policy notices:** ShipWiz may record the acknowledged policy version, server timestamp, app version, app build, and acknowledgment method for each signed-in account.
 
-### Service Operations
-- **Account Management**: User registration and authentication
-- **Service Delivery**: Providing and maintaining shipping label services
-- **Contract Performance**: Purchase processing and service fulfillment
-- **Communication**: Updates, notifications, and customer support
+## Uses
 
-### Business Operations
-- **Analytics**: Service improvement and usage monitoring
-- **Marketing**: Promotional communications (with opt-out options)
-- **Legal Compliance**: Regulatory requirements and dispute resolution
-- **Business Transfers**: Merger, acquisition, or asset transfer scenarios
+Information is used to operate accounts; verify addresses; provide rates, labels, tracking, customs, supported hazardous-material, insurance, signature, payment, refund, and surcharge features; deliver notifications; support users; prevent fraud; analyze and improve the service; diagnose errors; and comply with law.
 
-## Third-Party Integrations
+## Service providers
 
-### Analytics Services
-- **Firebase Analytics**: Google-provided service with privacy controls
-- **Opt-Out Options**: Device advertising settings and Google privacy controls
-- **Data Safeguarding**: Google's data protection policies apply
-- **Partner Data Sharing**: Governed by Google's partner sites policy
+- EasyPost, carriers, address-verification, insurance, and claims partners
+- Stripe, Apple Pay, payment networks, banks, and fraud-prevention partners
+- Google Firebase and Google Cloud
+- OneSignal and Apple Push Notification service
+- Firebase Authentication and Twilio
+- Google Analytics, Google reCAPTCHA, Formspree, Slack, and Atlassian Statuspage
 
-### Payment Processing
-- **Stripe Integration**: Secure payment processing with PCI-DSS compliance
-- **Data Isolation**: No storage of payment card details by ShipWiz
-- **Security Standards**: PCI Security Standards Council requirements
-- **Privacy Policy**: Stripe's privacy policy governs payment data
+## Sale, sharing, and advertising
 
-## Regional Compliance
+ShipWiz does not sell personal information and does not share it for cross-context behavioral advertising. Information is disclosed to service providers for app functionality, analytics, payments, shipping, notifications, support, security, and legal compliance.
 
-### GDPR (European Union)
-- **Legal Basis**: Consent, contract performance, legal obligations, vital interests
-- **Data Subject Rights**: Access, rectification, cancellation, opposition
-- **Response Timeline**: Prompt responses to rights requests
-- **Data Protection Authority**: Right to complain to local DPA in EEA
+## Retention and rights
 
-### CCPA (California)
-- **Personal Information Categories**: 11 defined categories with collection status
-- **Consumer Rights**: Notice, request, opt-out, deletion, non-discrimination
-- **Business Purposes**: Detailed disclosure of data usage
-- **Sale Definitions**: Comprehensive definition including value exchange
+Information is retained as needed for account and service operation, transactions, fraud prevention, carrier and insurance requirements, disputes, legal compliance, and claims. Users can manage addresses and notifications, delete their account in ShipWiz Settings, or contact `support@shipwiz.app` to exercise applicable access, correction, deletion, portability, objection, restriction, or appeal rights.
 
-### California-Specific Rights
-- **Shine the Light Law**: Annual information requests for marketing disclosures
-- **Minor Privacy Rights**: Content removal rights for users under 18
-- **Do Not Track**: Policy disclosure for DNT signal handling
+## California notice
 
-## Data Security & Retention
+Collected CCPA categories include identifiers, California customer records information, commercial information, internet or electronic network activity, coarse geolocation information, and limited service-preference inferences. ShipWiz does not sell these categories or share them for cross-context behavioral advertising.
 
-### Security Measures
-- **Industry Standards**: Commercially acceptable protection methods
-- **Transmission Security**: No guarantee of 100% security acknowledged
-- **Data Integrity**: Measures to prevent unauthorized access and modification
-- **Incident Response**: Procedures for security breach management
+## Updates
 
-### Retention Policies
-- **Purpose Limitation**: Data retained only as long as necessary
-- **Legal Requirements**: Compliance with applicable laws and regulations
-- **Usage Data**: Generally shorter retention periods
-- **Security Enhancement**: Extended retention for security improvements
-
-## User Rights & Controls
-
-### Access & Correction
-- **Data Portability**: Right to receive personal data in usable format
-- **Information Requests**: Details about collection, use, and sharing
-- **Correction Rights**: Ability to update or amend personal information
-- **Verification Process**: Identity confirmation for rights requests
-
-### Deletion & Opt-Out
-- **Deletion Rights**: Right to request personal data removal
-- **Opt-Out Options**: Sale of personal information prevention
-- **Service Impact**: How rights exercise affects service availability
-- **Processing Timeline**: 45-day response window with possible extension
-
-## Contact & Communication
-- **Support Email**: support@shipwiz.app for privacy inquiries
-- **Website Contact**: Direct form at shipwiz.app/#ContactUs
-- **Postal Address**: 1209 Mountain Rd Pl NE, STE R, Albuquerque, NM 87110
-- **Response Commitment**: Timely and comprehensive privacy request handling
-
-## Policy Updates
-- **Change Notice**: Email and prominent service notice for material changes
-- **Review Recommendation**: Periodic policy review encouraged
-- **Effective Date**: Updates effective when posted unless otherwise specified
-- **Continued Use**: Acceptance of updated terms through service usage
+Material changes may be announced through the app, website, email, or another appropriate channel. A privacy-policy acknowledgment records notice; it does not waive user rights or replace separate consent where consent is legally required.
