@@ -2,11 +2,13 @@
 
 ## Document information
 
-- **Effective date:** July 12, 2026
-- **Last updated:** July 12, 2026
-- **Policy version:** `2026-07-12`
+- This version takes effect upon publication.
+- **Last updated:** November 28, 2026
+- **Policy version:** `2026-11-28`
 - **Company:** ShipWiz LLC, 1209 Mountain Rd Pl NE, STE R, Albuquerque, NM 87110
 - **Scope:** ShipWiz iOS app, website, customer support, and related shipping services
+
+If your app asks you to acknowledge version 2026-07-12, read the [July 12, 2026 Privacy Policy](https://shipwiz.app/policies/2026-07-12/privacy-policy.html).
 
 ## What ShipWiz collects
 
@@ -25,7 +27,7 @@
 - **Contact import:** the app uses Apple's picker for one user-selected contact and does not upload the full address book.
 - **Camera:** Stripe's payment interface may use the camera to scan card details; ShipWiz does not retain a card photograph.
 - **Face ID:** authentication occurs through iOS; ShipWiz does not receive or store biometric templates.
-- **Policy notices:** ShipWiz may record the acknowledged policy version, server timestamp, app version, app build, and acknowledgment method for each signed-in account.
+- ShipWiz records the Terms version you accepted and the Privacy Policy version you acknowledged for your account. Records may include the server timestamp, app version, build, and method.
 
 ## Uses
 
@@ -33,7 +35,8 @@ Information is used to operate accounts; verify addresses; provide rates, labels
 
 ## Service providers
 
-- EasyPost, carriers, address-verification, insurance, and claims partners
+- When you submit or update a shipping profile, ShipWiz shares your legal name, business name if applicable, physical address, email address, and phone number with the shipping partner that verifies shippers and generates labels. For a personal account, it may use your legal name in its business-name field. You authorize this sharing when you accept the ShipWiz Terms.
+- Selected carriers, address-verification services, and insurance or claims partners receive information needed for their part of the shipment.
 - Stripe, Apple Pay, payment networks, banks, and fraud-prevention partners
 - Google Firebase and Google Cloud
 - OneSignal and Apple Push Notification service

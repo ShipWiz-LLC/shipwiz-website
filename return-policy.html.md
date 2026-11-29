@@ -23,6 +23,8 @@
 3. **Required Information**: Include label tracking number and return reason
 4. **Submission**: Complete return request through app interface
 
+Open the unused label in Settings → Purchase History and tap **Request refund** if available. If the option is unavailable, contact support with the tracking number and reason for the return.
+
 #### Documentation Requirements
 - **Tracking Number**: Essential for label identification and processing
 - **Return Reason**: Explanation for refund request
@@ -31,11 +33,18 @@
 
 ## Refund Processing
 
-### Timeline & Procedures
+### Labels purchased before the shipping upgrade
 - **Processing Window**: Refunds processed within 72 hours of request
 - **Email Confirmation**: Immediate notification upon refund processing
 - **Label Invalidation**: Returned labels removed from ShipWiz account
 - **Payment Method**: Refunds processed through original payment method
+
+### In-app postage refunds
+
+Stop using the label once you submit a request. Your purchase shows **Refund
+requested** during postage review. Once the full postage credit is confirmed, ShipWiz starts a refund to your original payment method.
+Your purchase shows **Refunded** when the payment refund is confirmed, or **Refund denied** if the postage refund is declined. Carrier review times vary. Separately purchased insurance
+is excluded.
 
 ### Payment Processing
 - **Stripe Integration**: Secure refund processing through Stripe platform
@@ -47,7 +56,7 @@
 
 ### Label Usage Restrictions
 - **Invalid Status**: Refunded labels cannot be used for shipping
-- **System Removal**: Labels automatically removed from user account
+- **System Removal**: Refunded labels purchased before the shipping upgrade are removed from the user account
 - **Reactivation**: No reactivation possible after refund processing
 - **New Purchase**: Fresh labels required for future shipping needs
 

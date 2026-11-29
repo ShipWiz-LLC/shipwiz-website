@@ -2,12 +2,14 @@
 
 ## Document information
 
-- **Effective date:** June 2, 2025
-- **Last updated:** June 2, 2025
-- **Terms version:** `2025-06-02`
+- This version takes effect for your account when you accept it, subject to the notice described in section 13.
+- **Last updated:** November 28, 2026
+- **Terms version:** `2026-11-28`
 - **Company:** ShipWiz LLC, 1209 Mountain Rd Pl NE, STE R, Albuquerque, NM 87110
 - **Service:** ShipWiz application and related shipping-label services
 - **Age requirement:** Users must be over 18
+
+This update explains the information used to verify a shipping profile. You can also read the [June 2, 2025 Terms](https://shipwiz.app/policies/2025-06-02/terms-and-conditions.html).
 
 ## Agreement and eligibility
 
@@ -19,6 +21,8 @@
 ## Accounts
 
 - Account information must remain accurate, complete, and current.
+- Accepting these Terms authorizes ShipWiz to share the legal name, business name if applicable, physical address, email address, and phone number you submit with its shipping partner. The partner needs these details to verify shippers and generate labels. For a personal account, it may use your legal name in its business-name field.
+- You can review the details before submitting your shipping profile or an update and must be authorized to use them.
 - Users are responsible for protecting their credentials and for Account activity.
 - Unauthorized use or security breaches must be reported promptly.
 - Usernames may not impersonate others, infringe rights, or contain offensive material.
