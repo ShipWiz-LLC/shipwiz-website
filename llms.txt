@@ -1,10 +1,10 @@
 # ShipWiz Website
 
-> Professional marketing website for ShipWiz iOS app - a sustainable shipping label platform offering discounted rates from 85+ carriers with 1% revenue donated to climate initiatives. Built with Webflow featuring modern animations, responsive design, and comprehensive legal documentation.
+> ShipWiz is an iPhone app for comparing rates and buying labels for U.S. shipments.
 
-ShipWiz is a shipping label platform that provides up to 78% discounts off retail rates from major carriers including USPS, UPS, FedEx, DHL, and 80+ others. The website serves as the primary marketing hub for the iOS application, emphasizing environmental sustainability through Stripe Climate partnership and professional shipping solutions for businesses and individuals.
+Customers can compare available USPS, UPS, and FedEx services for their package and destination and review the total before buying. ShipWiz contributes 1% of every purchase to remove CO₂ from the atmosphere through Stripe Climate.
 
-The platform features comprehensive shipping tools including QR code generation, carrier tracking, email delivery updates, Saturday delivery options, PDF sharing capabilities, and direct device printing via AirPrint. The website showcases these features through professional design and clear value propositions.
+Customers can share an unused shipping label as a PDF, print it with AirPrint, and find earlier purchases and carrier tracking in shipment history.
 
 ## Documentation
 

@@ -3,15 +3,11 @@
 Welcome to the ShipWiz website's GitHub page! This repository hosts the public web resources associated with the ShipWiz platform. ShipWiz is your ultimate shipping label hub—empowering you to print, track, save money, and help the environment all from one place.
 
 ## Features
-- Easy carrier tracking
-- Delivery updates sent directly to your email
-- Convenient sharing of labels via PDF
-- QR code generation for label printing (no printer required)
-- Print your label directly from your device (compatible AirPrint printer required)
-- Saturday delivery option at the flip of a toggle
-- Accessible label history for quick reference
-- A simple and user-friendly interface
-- A dedicated wizard to assist you when needed
+
+- Compare USPS, UPS, and FedEx services available for a U.S. shipment.
+- Review the total before buying a label.
+- Share an unused label as a PDF or print it with AirPrint.
+- Find earlier purchases and carrier tracking in your shipment history.
 
 ## Website
 Explore our services and learn more at [ShipWiz](https://www.shipwiz.app).

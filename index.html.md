@@ -22,14 +22,14 @@
 ## Value Propositions
 
 ### Carrier Network
-- **85+ Global Carriers**: Including USPS, UPS, FedEx, DHL, Canada Post, OnTrac, GLS
-- **Comprehensive Coverage**: Domestic and international shipping options
-- **Major Brand Partnerships**: Established relationships with top logistics providers
 
-### Cost Savings
-- **Up to 78% Off Retail Rates**: Significant discounts on shipping costs
-- **Competitive Pricing**: World-class shipping services at reduced rates
-- **Professional Features**: Business-grade tools at consumer-friendly prices
+- ShipWiz shows available USPS, UPS, and FedEx services for U.S. shipments.
+- Packages, destinations, and selected options determine which services appear.
+
+### Rates and labels
+
+- Compare prices and review the total before buying a label.
+- Share an unused label as a PDF or print it from an iPhone using AirPrint.
 
 ### Environmental Impact
 - **1% Climate Contribution**: Stripe Climate partnership for carbon removal
@@ -39,15 +39,9 @@
 ## Features & Capabilities
 
 ### Core Shipping Tools
-- **Easy Carrier Tracking**: Real-time package monitoring
-- **Email Delivery Updates**: Automated notifications sent directly to email
-- **PDF Label Sharing**: Convenient label distribution via PDF format
-- **QR Code Generation**: Print labels without requiring a physical printer
-- **Direct Device Printing**: AirPrint compatibility for immediate printing
-- **Saturday Delivery**: Weekend delivery option with simple toggle
-- **Label History**: Accessible record of all previous shipments
-- **User-Friendly Interface**: Simple and intuitive design
-- **Dedicated Wizard**: Built-in assistance for shipping guidance
+
+- Complete a shipping profile before buying a label.
+- Find past purchases and open carrier tracking from shipment history.
 
 ### Technical Integration
 - **iOS App**: Native application available on App Store (ID: 6737173498)
