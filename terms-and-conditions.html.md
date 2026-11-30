@@ -3,13 +3,13 @@
 ## Document information
 
 - This version takes effect for your account when you accept it, subject to the notice described in section 13.
-- **Last updated:** November 28, 2026
-- **Terms version:** `2026-11-28`
+- **Last updated:** November 30, 2026
+- **Terms version:** `2026-11-30`
 - **Company:** ShipWiz LLC, 1209 Mountain Rd Pl NE, STE R, Albuquerque, NM 87110
 - **Service:** ShipWiz application and related shipping-label services
 - **Age requirement:** Users must be over 18
 
-This update explains the information used to verify a shipping profile. You can also read the [June 2, 2025 Terms](https://shipwiz.app/policies/2025-06-02/terms-and-conditions.html).
+This update explains carrier adjustments, card authorization, and the original invoice due date. Read the [November 28, 2026 Terms](https://shipwiz.app/policies/2026-11-28/terms-and-conditions.html) or the [June 2, 2025 Terms](https://shipwiz.app/policies/2025-06-02/terms-and-conditions.html).
 
 ## Agreement and eligibility
 
@@ -36,14 +36,15 @@ This update explains the information used to verify a shipping profile. You can 
 - ShipWiz may refuse or cancel Orders for availability, pricing, Order, fraud, or legality concerns.
 - Prices may change before Order acceptance and, in limited circumstances outside ShipWiz's control, after acceptance.
 - Payment methods may include approved credit or debit cards and Apple Pay.
-- Any return or cancellation right is subject to the full Terms and any applicable Returns Policy.
+- For digital labels, see the [shipping label refund policy](https://shipwiz.app/return-policy.html). In the updated checkout, ShipWiz starts a refund to the original payment method after confirming the full postage credit.
 
 ## Carrier surcharges
 
 - Senders are responsible for carrier adjustments caused by inaccurate package weight, dimensions, specifications, or address information.
 - ShipWiz may contact the sender about an adjustment and may restrict an Account while an invoice remains unpaid.
 - ShipWiz may require all open invoices to be settled before restoring access.
-- Communicated surcharges may be charged to an on-file payment method.
+- In the updated checkout, the selected-card option covers one adjustment up to $10 for that shipment. The carrier’s explanation and amount appear in shipment history before ShipWiz attempts the charge. Customers who skip the option, exceed the authorization, or have an unsuccessful charge receive an invoice.
+- Any balance still owed after the invoice’s original due date is late. Requesting review leaves that date in place.
 - Excessive or costly surcharges may include a 10% processing fee.
 - Overdue invoices or disputed surcharge invoices may be referred to Rocket Receivables.
 

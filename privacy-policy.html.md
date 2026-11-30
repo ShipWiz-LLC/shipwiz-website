@@ -3,21 +3,22 @@
 ## Document information
 
 - This version takes effect upon publication.
-- **Last updated:** November 28, 2026
-- **Policy version:** `2026-11-28`
+- **Last updated:** November 30, 2026
+- **Policy version:** `2026-11-30`
 - **Company:** ShipWiz LLC, 1209 Mountain Rd Pl NE, STE R, Albuquerque, NM 87110
 - **Scope:** ShipWiz iOS app, website, customer support, and related shipping services
 
-If your app asks you to acknowledge version 2026-07-12, read the [July 12, 2026 Privacy Policy](https://shipwiz.app/policies/2026-07-12/privacy-policy.html).
+Read earlier privacy policies dated [November 28, 2026](https://shipwiz.app/policies/2026-11-28/privacy-policy.html) or [July 12, 2026](https://shipwiz.app/policies/2026-07-12/privacy-policy.html).
 
 ## What ShipWiz collects
 
 - Account and contact information: name, email, telephone number, sign-in information, and support contact details.
 - Sender, return, and recipient shipping addresses.
-- Shipment content: package measurements, customs data, supported hazardous-material declarations, insurance descriptions and values, signature options, and package presets.
-- Payment and commercial information processed through Stripe or Apple Pay, including transaction status, label purchases, insurance, refunds, and surcharges. ShipWiz does not store full card numbers or card security codes.
+- Shipment content: package measurements, customs data, supported hazardous-material declarations, descriptions and values for previously insured shipments, signature options, and package presets.
+- Payment and commercial information processed through Stripe or Apple Pay, including transaction status, label purchases, earlier coverage, refunds, and surcharges. ShipWiz does not store full card numbers or card security codes.
 - Firebase account IDs, app/device installation IDs, push subscriptions, shipment IDs, label IDs, and tracking numbers.
 - App and website interactions, notification engagement, sessions, printing, sharing, and checkout events.
+- To help you finish a shipment, ShipWiz may record which steps you reached, when they happened, how long they took, and their outcomes. Examples include sign-in, policy review, shipping profile setup, rates, payment, label creation, and checkout recovery. A record may include the app version and build, a randomly generated reference, and a technical error category. After sign-in, authorized staff may review account-linked steps to locate a failure and help you resume. We use Firebase for these records and for usage and crash diagnostics. These step records exclude addresses, verification codes, card details, and text you entered.
 - General country or region inferred from IP address. The app does not request precise GPS location.
 - Crash, diagnostic, device, operating-system, app-version, language, time-zone, carrier, and network information.
 - Support messages, survey responses, and policy acknowledgment records.
@@ -31,12 +32,12 @@ If your app asks you to acknowledge version 2026-07-12, read the [July 12, 2026 
 
 ## Uses
 
-Information is used to operate accounts; verify addresses; provide rates, labels, tracking, customs, supported hazardous-material, insurance, signature, payment, refund, and surcharge features; deliver notifications; support users; prevent fraud; analyze and improve the service; diagnose errors; and comply with law.
+Information is used to operate accounts; verify addresses; provide rates, labels, tracking, customs, supported hazardous-material, signature, payment, refund, and surcharge features; deliver notifications; support users; prevent fraud; analyze and improve the service; diagnose errors; and comply with law.
 
 ## Service providers
 
 - When you submit or update a shipping profile, ShipWiz shares your legal name, business name if applicable, physical address, email address, and phone number with the shipping partner that verifies shippers and generates labels. For a personal account, it may use your legal name in its business-name field. You authorize this sharing when you accept the ShipWiz Terms.
-- Selected carriers, address-verification services, and insurance or claims partners receive information needed for their part of the shipment.
+- Selected carriers, address-verification services, and partners handling earlier coverage or claims receive information needed for their part of the shipment.
 - Stripe, Apple Pay, payment networks, banks, and fraud-prevention partners
 - Google Firebase and Google Cloud
 - OneSignal and Apple Push Notification service
