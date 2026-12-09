@@ -1,0 +1,16 @@
+{
+  "appclips": {
+    "apps": ["45MN3CFWH4.app.shipwiz.ShipWiz.Clip"]
+  },
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["45MN3CFWH4.app.shipwiz.ShipWiz"],
+        "components": [
+          { "/": "/quote" },
+          { "/": "/quote/" }
+        ]
+      }
+    ]
+  }
+}
