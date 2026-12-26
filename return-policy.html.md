@@ -1,19 +1,36 @@
 # ShipWiz shipping label refunds
 
-A purchased label is eligible for a return within seven days of purchase if it has never been scanned or used for shipping.
+Return policy · Updated December 26, 2026
 
-## Request a refund
+**Request a refund within seven days of purchase.** The label must be unused and unscanned. Stop using the label and any associated QR code as soon as you request a refund.
 
-1. In ShipWiz, open **Settings → Purchase History** and select the unused label.
-2. Tap **Request refund** if it is available. Stop using the label as soon as you submit the request.
-3. If the action is unavailable, open **Settings → Contact support** and include the tracking number and reason for the return.
+Open **Settings → Contact support** in ShipWiz or email [support@shipwiz.app](mailto:support@shipwiz.app). Include the tracking number and the reason for your request. Never send card details.
 
-## Follow an in-app request
+## How to request a refund
 
-Purchase History shows **Refund requested** while the carrier reviews the postage. Once ShipWiz confirms the full postage credit, it starts the refund to the original payment method. **Refunded** means the payment refund succeeded. **Refund denied** means the carrier declined the postage refund. Review times vary.
+Find the label in **Settings → Purchase History**. If you see **Request refund**, you can submit it there. Otherwise, contact support within the same seven-day window. If the app shows an error, contact us right away.
+
+The seven days are for submitting your request. Carrier review can take longer. A label may still appear in your history as printed or unused even after the carrier’s cancellation deadline has passed.
+
+## What the carrier checks
+
+We check that the label is unused and that the carrier can still cancel it. Submitting a request does not guarantee approval. Carriers can decline requests for labels that have been scanned, used, processed or submitted too late.
+
+- **USPS** reviews requests for a credit on unused prepaid postage. A request can remain pending while USPS checks for use.
+- **UPS and FedEx** may void an unused label instead of issuing a postage credit. If you paid ShipWiz, a carrier void alone does not put money back on your card. Contact support to confirm the outcome.
+
+## When you’ll get your refund
+
+For labels purchased through the updated checkout, ShipWiz starts the refund to your original payment method through Stripe once we confirm the full postage credit. For a voided label, we check whether the carrier billed for it. Review times vary. Your bank may take additional time to post the refund.
+
+For in-app requests, **Refund requested** means review is pending. **Refund denied** means the carrier declined the request. **Refunded** means the payment refund succeeded. If you requested help by email, reply to the same email thread for a status check.
+
+Postage refunds exclude separately purchased insurance. If you use a refunded label, the original charge and any applicable refund processing fees may be charged again.
 
 ## Earlier purchases
 
-For labels purchased before the shipping upgrade, ShipWiz processes refunds within 72 hours of the request and emails confirmation. The refunded label is removed from the account. The postage refund excludes any separately purchased insurance.
+This update applies to purchases made from publication onward. Earlier purchases keep the terms that applied when you bought the label. See the [previous return policy](/policies/2026-11-30/return-policy.html).
 
-Using a refunded label can result in the original charge and any applicable refund processing fees being reapplied to the payment method. See the [full return policy](return-policy.html).
+For eligible labels bought before the shipping upgrade, we process refunds within 72 hours of the request, email confirmation and remove the refunded label from your account.
+
+Nothing in this policy limits rights you have under applicable law.
