@@ -104,25 +104,49 @@ class PublicPaths(unittest.TestCase):
 
     def test_separate_dispute_and_surcharge_notices(self):
         live = Page("terms-and-conditions.html")
+        active = Page("policies/2026-11-30/terms-and-conditions.html")
         payment = Page("policies/2026-12-01/terms-and-conditions.html")
-        path = "policies/2027-01-28/terms-and-conditions.html"
+        previous = Page("policies/2027-01-28/terms-and-conditions.html")
+        path = "policies/2027-01-29/terms-and-conditions.html"
         future = Page(path)
         self.check_paths(live, "terms-and-conditions.html")
         self.check_paths(future, path)
         self.assertIn("<strong>Terms version:</strong> 2026-11-30<", live.source)
+        self.assertEqual(live.source.split("<article")[1].split("</article>")[0],
+                         active.source.split("<article")[1].split("</article>")[0])
+        self.assertIn("<strong>Terms version:</strong> 2027-01-28<", previous.source)
+        self.assertIn("direct notice at least 30 days", previous.source)
         self.assertIn("/policies/2026-12-01/terms-and-conditions.html#surcharges", live.urls)
+        self.assertIn("January 3, 2027", live.source)
+        self.assertIn("/" + path + "#agreement", live.urls)
         self.assertIn("/" + path + "#law", live.urls)
+        self.assertIn("https://www.shipwiz.app/" + path, future.urls)
         self.assertNotIn("class action waiver", live.source.split('<article')[1].lower())
         self.assertNotIn("class action waiver", payment.source.lower())
+
         def surcharges(page):
             return page.source.split('<section id="surcharges">')[1].split("</section>")[0]
+
         self.assertEqual(surcharges(payment), surcharges(future))
+        self.assertIn("/policies/2026-12-27/privacy-policy.html", future.urls)
         for text in (live.source, future.source, (ROOT / "terms-and-conditions.html.md").read_text()):
-            for term in ("No arbitration is required", "January 28, 2027", "30 calendar days",
-                         "mailto:support@shipwiz.app?subject=Class%20action%20opt-out"):
+            self.assertNotIn("/policies/2027-01-28/", text)
+            for term in ("No arbitration is required", "January 29, 2027", "30 calendar days",
+                         "mailto:support@shipwiz.app?subject=Class%20action%20opt-out",
+                         "30 full days", "signed in to that account", "app is in the foreground",
+                         "new and existing accounts", "expressly accept",
+                         "January 28 proposal", "earlier agreement", "send a letter"):
                 self.assertIn(term, text)
-        for term in ("<strong>Terms version:</strong> 2027-01-28<", 'id="law"', 'id="opt-out"',
+
+    def test_notice_period_and_waiver_opt_out_are_independent(self):
+        future = Page("policies/2027-01-29/terms-and-conditions.html")
+        for term in ("<strong>Terms version:</strong> 2027-01-29<", 'id="law"', 'id="opt-out"',
+                     'id="agreement"', 'id="contact"', "ShipWiz LLC, a New Mexico limited liability company",
+                     "Arizona law governs", "signed in to that account", "We give this notice in the app", "first confirmed display", "switching devices",
+                     "does not start the period", "does not count as acceptance", "earlier opt-outs",
+                     "does not shorten that period", "after the opt-out period ends without an opt-out",
+                     "postmark date", "service and prices", "guest use",
                      "individual capacity", "nonwaivable", "affirmative acknowledgment",
                      "earlier purchases", "small claims court", "jury trial", "public injunctive relief",
-                     "does not undo your opt-out", "direct notice at least 30 days"):
+                     "does not undo your opt-out"):
             self.assertIn(term, future.source)

@@ -6,9 +6,13 @@ Notice published December 3, 2026. Starting no earlier than January 3, 2027, onc
 
 ## Proposed class action waiver
 
-Notice published December 27, 2026. No change to your rights today. Where the law allows, you and ShipWiz would bring future claims individually in court. Neither side could bring or join a class action on those claims. No arbitration is required. This change would apply only after advance notice and express acceptance of the new Terms, no earlier than January 28, 2027.
+No change to your rights today. The new proposal replaces the January 28 proposal. Where the law allows, you and ShipWiz would bring covered future claims individually in court. Neither side could bring or join a class action on those claims. No arbitration is required.
 
-You can opt out for free before or within 30 calendar days after you first accept those Terms and keep using ShipWiz. Email [support@shipwiz.app](mailto:support@shipwiz.app?subject=Class%20action%20opt-out). [Read section 11, including exceptions and how to opt out](https://www.shipwiz.app/policies/2027-01-28/terms-and-conditions.html#law).
+For new and existing accounts, the review period starts when we first show this notice while you’re signed in to that account and the app is in the foreground. We’ll ask for your agreement only after 30 full days have passed and no earlier than January 29, 2027. Any earlier agreement stays in effect until you expressly accept the new Terms.
+
+You can opt out for free before or within 30 calendar days after you first accept the new Terms and keep using ShipWiz. Email [support@shipwiz.app](mailto:support@shipwiz.app?subject=Class%20action%20opt-out) or send a letter. Earlier opt-outs still count.
+
+[How the notice period works](https://www.shipwiz.app/policies/2027-01-29/terms-and-conditions.html#agreement) · [Read section 11, including exceptions and how to opt out](https://www.shipwiz.app/policies/2027-01-29/terms-and-conditions.html#law)
 
 ## Document information
 
