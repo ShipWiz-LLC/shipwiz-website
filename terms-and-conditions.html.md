@@ -4,6 +4,12 @@
 
 Notice published December 3, 2026. Starting no earlier than January 3, 2027, once you accept the updated Terms, paying for a new label in the updated checkout will authorize the full verified carrier surcharge for that shipment. ShipWiz will try the card used for that label first, then an eligible saved card shown at checkout if the first card is unavailable or declined. Earlier labels keep their original payment terms. [Read the updated surcharge terms](https://www.shipwiz.app/policies/2026-12-01/terms-and-conditions.html#surcharges).
 
+## Proposed class action waiver
+
+Notice published December 27, 2026. No change to your rights today. Where the law allows, you and ShipWiz would bring future claims individually in court. Neither side could bring or join a class action on those claims. No arbitration is required. This change would apply only after advance notice and express acceptance of the new Terms, no earlier than January 28, 2027.
+
+You can opt out for free before or within 30 calendar days after you first accept those Terms and keep using ShipWiz. Email [support@shipwiz.app](mailto:support@shipwiz.app?subject=Class%20action%20opt-out). [Read section 11, including exceptions and how to opt out](https://www.shipwiz.app/policies/2027-01-28/terms-and-conditions.html#law).
+
 ## Document information
 
 - This version takes effect for your account when you accept it, subject to the notice described in section 13.
