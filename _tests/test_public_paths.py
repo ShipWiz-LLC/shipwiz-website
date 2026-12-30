@@ -81,7 +81,8 @@ class PublicPaths(unittest.TestCase):
         self.assertIn("mailto:support@shipwiz.app", page.urls)
         for text in (page.source, (ROOT / "return-policy.html.md").read_text(encoding="utf-8")):
             for phrase in ("within seven days of purchase", "unused and unscanned", "Contact support",
-                           "does not guarantee approval", "USPS", "UPS and FedEx",
+                           "Your request date is the day we receive your email, even if we reply after the deadline.",
+                           "Label refunds → Email support", "does not guarantee approval", "USPS", "UPS and FedEx",
                            "full postage credit", "original payment method", "72 hours"):
                 self.assertIn(phrase, text)
 

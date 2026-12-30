@@ -1,14 +1,16 @@
 # ShipWiz shipping label refunds
 
-Return policy · Updated December 26, 2026
+Return policy · Effective December 26, 2026
 
 **Request a refund within seven days of purchase.** The label must be unused and unscanned. Stop using the label and any associated QR code as soon as you request a refund.
+
+**Your request date is the day we receive your email, even if we reply after the deadline.**
 
 Open **Settings → Contact support** in ShipWiz or email [support@shipwiz.app](mailto:support@shipwiz.app). Include the tracking number and the reason for your request. Never send card details.
 
 ## How to request a refund
 
-Find the label in **Settings → Purchase History**. If you see **Request refund**, you can submit it there. Otherwise, contact support within the same seven-day window. If the app shows an error, contact us right away.
+Find the label in **Settings → Purchase History**. Open **Label refunds → Email support** to draft your request. If you don’t see that option, email us directly. If the app shows an error, contact us right away.
 
 The seven days are for submitting your request. Carrier review can take longer. A label may still appear in your history as printed or unused even after the carrier’s cancellation deadline has passed.
 
